@@ -3,7 +3,7 @@
 
 package:
   name: r-bnlearn
-  version: {{ version|replace('-', '_') }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c61c05842a758a2c1f71521fbe37aa698838d986a5a9909fcf96b41f3e4c1ddd
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
