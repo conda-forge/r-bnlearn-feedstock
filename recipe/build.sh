@@ -1,5 +1,6 @@
 #!/bin/bash
 
+mkdir -p ${HOME}/.R
 tee ${HOME}/.R/Makevars << EOF
 CC17=${CC}
 EOF
